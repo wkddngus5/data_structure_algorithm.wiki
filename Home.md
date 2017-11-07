@@ -1,7 +1,7 @@
-#Data structure and Algorithm
+# Data structure and Algorithm
 
-##section1
+## section1
 
-##section2
+## section2
  - Maximum subarray
  - Heap sort
